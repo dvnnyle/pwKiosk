@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --bg2: #0d1426;
+      --card: #16233a; /* slightly lighter for contrast */
+      --text: #e5e7eb;
+      --muted: #a1a9b8;
+      --border: #2a3a50; /* a bit brighter for clearer edges */
+      --accent: #7c5cff;
+      --accent2: #60a5fa;
+      --hover: #0f1a2f;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; font-family:'Poppins', sans-serif; background: var(--bg); color: var(--text); }
+    .container { max-width: 980px; margin: 32px auto; padding: 0 16px; }
+    .header { display:flex; align-items:center; justify-content:space-between; margin-bottom: 16px; }
+    .title { font-size: 26px; font-weight: 700; margin:0; letter-spacing: 0.2px; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; box-shadow: 0 10px 24px rgba(5,10,20,0.3); }
+    .section-title { font-size: 15px; font-weight: 600; margin:0 0 8px; color: var(--text); opacity: 0.92; }
+    .row { display:flex; flex-wrap: wrap; gap: 8px; align-items:center; }
+    .btn { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; font-size: 14px; font-weight: 600; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease; }
+    .btn:hover { background: var(--hover); border-color: #243244; transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #0b1220; border-color: transparent; }
+    .btn-primary:hover { filter: brightness(1.05); }
+    .list { margin:8px 0 0; padding-left: 18px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="title">Admin Home</h1>
+      <div class="row">
+        <button id="logoutBtn" class="btn">Logg ut</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="section">
+        <h2 class="section-title">Hurtig</h2>
+        <div class="row">
+          <button id="toggleFullscreenBtn" class="btn">Toggle Fullscreen</button>
+          <button id="reloadBtn" class="btn">Reload App</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Skrivere</h2>
+        <div class="row">
+          <button id="listPrintersBtn" class="btn">List Printers</button>
+        </div>
+        <ul id="printersList" class="list"></ul>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Billetter</h2>
+        <div class="row">
+          <button id="goPrintBtn" class="btn">Til Print Ticket</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Verktøy</h2>
+        <div class="row">
+          <button id="goCustomPrintBtn" class="btn btn-primary">Åpne Custom Print</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Navigasjon</h2>
+        <div class="row">
+          <button id="goHomeBtn" class="btn">Til Kiosk Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/adminHome.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Finn billetter</title>
+  <link rel="stylesheet" href="../styles/printTicket.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="stars2"></div>
+  <div id="stars3"></div>
+
+  <div class="container">
+    <div id="loaderOverlay" class="loader-overlay" style="display:none;">
+      <div class="loader-content">
+        <div class="spinner"></div>
+        <div id="loaderText" class="loader-text">Laster billetter...</div>
+      </div>
+    </div>
+    <h1>Finn billetter</h1>
+    <hr class="title-divider">
+    <div class="toggle" style="display:flex;gap:8px;margin:16px 0;">
+      <button id="togglePhone" class="btn" style="flex:1;background:#6a5f9e;color:#fff;border-color:#6a5f9e;">Telefon</button>
+      <button id="toggleManual" class="btn" style="flex:1;background:#ffffff;color:#6a5f9e;border-color:#6a5f9e;">Manuell kode</button>
+    </div>
+    <p style="margin:6px 0 16px;color:#445;">Skriv ut billetter kjøpt i appen.</p>
+    
+    <div id="phoneSection" style="margin-bottom:24px;">
+      <h3 style="color:#8e44ad;">Søk med telefonnummer</h3>
+      <input type="tel" id="phoneNumber" placeholder="12345678" maxlength="8" style="width:100%;font-size:1.3rem;padding:12px;margin:8px 0;border-radius:8px;border:2px solid #27ae60;text-align:center;letter-spacing:2px;font-family:'Poppins', sans-serif;box-sizing:border-box;display:block;">
+      <div id="phoneDialPad" class="dial-pad" aria-label="Numerisk tastatur for telefon" style="margin-top:12px;">
+        <div class="dial-grid">
+          <button class="key-btn" data-type="digit" data-value="1">1</button>
+          <button class="key-btn" data-type="digit" data-value="2">2</button>
+          <button class="key-btn" data-type="digit" data-value="3">3</button>
+          <button class="key-btn" data-type="digit" data-value="4">4</button>
+          <button class="key-btn" data-type="digit" data-value="5">5</button>
+          <button class="key-btn" data-type="digit" data-value="6">6</button>
+          <button class="key-btn" data-type="digit" data-value="7">7</button>
+          <button class="key-btn" data-type="digit" data-value="8">8</button>
+          <button class="key-btn" data-type="digit" data-value="9">9</button>
+          <button class="key-btn key-btn--back" data-type="backspace" aria-label="Slett">⌫</button>
+          <button class="key-btn" data-type="digit" data-value="0">0</button>
+          <button class="key-btn key-btn--enter" data-type="enter" aria-label="Søk">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="manualSection" style="display:none;">
+      <h3 style="color:#8e44ad;">Søk med Manuell-kode</h3>
+      <input type="text" id="backupCode" placeholder="123 456" maxlength="7" style="width:100%;font-size:1.3rem;padding:12px;margin:8px 0;border-radius:8px;border:2px solid #8e44ad;text-align:center;letter-spacing:2px;font-family:'Poppins', sans-serif;box-sizing:border-box;display:block;">
+      <div id="manualDialPad" class="dial-pad" aria-label="Numerisk tastatur for manuell kode" style="margin-top:12px;">
+        <div class="dial-grid">
+          <button class="key-btn" data-type="digit" data-value="1">1</button>
+          <button class="key-btn" data-type="digit" data-value="2">2</button>
+          <button class="key-btn" data-type="digit" data-value="3">3</button>
+          <button class="key-btn" data-type="digit" data-value="4">4</button>
+          <button class="key-btn" data-type="digit" data-value="5">5</button>
+          <button class="key-btn" data-type="digit" data-value="6">6</button>
+          <button class="key-btn" data-type="digit" data-value="7">7</button>
+          <button class="key-btn" data-type="digit" data-value="8">8</button>
+          <button class="key-btn" data-type="digit" data-value="9">9</button>
+          <button class="key-btn key-btn--back" data-type="backspace" aria-label="Slett">⌫</button>
+          <button class="key-btn" data-type="digit" data-value="0">0</button>
+          <button class="key-btn key-btn--enter" data-type="enter" aria-label="Søk">OK</button>
+        </div>
+      </div>
+      <!-- Manual search button removed; use keypad OK to search -->
+    </div>
+
+    <div id="printStatus" style="margin-top:16px;color:#8e44ad;font-weight:500;"></div>
+
+    <div id="ticketsContainer" style="margin-top:24px;display:none;">
+      <h2 style="color:#1B2735;">Velg billetter å printe:</h2>
+      <div style="margin-bottom:16px;">
+        <button id="selectAllBtn" style="background:#27ae60;color:#fff;padding:8px 16px;border:none;border-radius:6px;cursor:pointer;margin-right:8px;">Velg alle</button>
+        <button id="deselectAllBtn" style="background:#e74c3c;color:#fff;padding:8px 16px;border:none;border-radius:6px;cursor:pointer;">Fjern alle</button>
+      </div>
+      <div id="ticketsList" style="max-height:400px;overflow-y:auto;"></div>
+      <button id="printSelectedBtn" style="background:#8e44ad;color:#fff;font-family:'Poppins';font-size:1.2rem;padding:12px 24px;border:none;border-radius:8px;cursor:pointer;margin-top:16px;display:none;width:100%;">Print valgte billetter</button>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-actions">
+      <button id="backBtn" class="btn back-btn" aria-label="Tilbake">Tilbake</button>
+      <button id="exitBtn" class="btn exit-btn" aria-label="Avslutt">Avslutt</button>
+    </div>
+  </div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/printTicket.js"></script>
+  <style>
+    .dial-pad { user-select: none; }
+    .dial-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .key-btn { 
+      display:flex; align-items:center; justify-content:center; 
+      height:60px; border-radius:10px; border:1px solid #d0c8eb; 
+      background:#ffffff; color:#1B2735; font-weight:700; font-size:22px; cursor:pointer; 
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .key-btn--back { background:#ffe8e5; color:#c0392b; border-color:#f5b7b1; font-size:20px; }
+    .key-btn--enter { background:#27ae60; color:#ffffff; border-color:#27ae60; font-size:18px; }
+    .key-btn:hover { filter: brightness(0.98); }
+    .key-btn:active { transform: translateY(1px); }
+    .footer-actions {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    .back-btn {
+      background: #ffffff;
+      color: #6a5f9e;
+      border-color: #6a5f9e;
+    }
+    .back-btn:hover { background: #f2efff; }
+    .back-btn:focus { outline: 2px solid #d0c8eb; outline-offset: 2px; }
+    .exit-btn {
+      background: #e74c3c;
+      color: #ffffff;
+    }
+    .exit-btn:hover { background: #c0392b; }
+    .exit-btn:focus { outline: 2px solid #f8c9c3; outline-offset: 2px; }
+    .footer-divider {
+      margin: 24px 0;
+      border: 0;
+      border-top: 1px solid #d0c8eb;
+    }
+  </style>
+</body>
+</html>

@@ -1,0 +1,183 @@
+html {
+  height: 100%;
+  background: radial-gradient(ellipse at bottom, #1B2735 0%, #010f3c 100%);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;  overflow: hidden;
+  position: fixed;
+  width: 100%;}
+
+#stars {
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  box-shadow: 1794px 970px #FFF, 320px 1305px #FFF, 755px 1145px #FFF, 1682px 1167px #FFF, 943px 1681px #FFF, 1530px 1009px #FFF, 219px 1412px #FFF, 1039px 454px #FFF, 1686px 1320px #FFF, 341px 1580px #FFF, 1524px 265px #FFF, 1149px 1629px #FFF, 1673px 1502px #FFF, 821px 1793px #FFF, 1706px 1432px #FFF, 1623px 824px #FFF, 1753px 1967px #FFF, 1024px 341px #FFF, 1389px 743px #FFF, 794px 1899px #FFF, 456px 987px #FFF, 1234px 456px #FFF, 876px 1567px #FFF, 234px 789px #FFF, 1456px 234px #FFF, 987px 1345px #FFF, 567px 1789px #FFF, 1678px 567px #FFF, 345px 1234px #FFF, 1890px 876px #FFF, 678px 1456px #FFF, 1345px 987px #FFF, 789px 345px #FFF, 1567px 1678px #FFF, 123px 1890px #FFF, 1789px 123px #FFF, 456px 678px #FFF, 1234px 1567px #FFF, 876px 234px #FFF, 1456px 789px #FFF, 234px 1345px #FFF, 1678px 456px #FFF, 567px 987px #FFF, 1890px 1234px #FFF, 345px 567px #FFF, 987px 1678px #FFF, 678px 234px #FFF, 1345px 1456px #FFF, 123px 876px #FFF, 1567px 345px #FFF, 789px 1789px #FFF, 1234px 123px #FFF, 456px 1567px #FFF, 1678px 789px #FFF, 234px 987px #FFF, 1456px 1345px #FFF, 876px 678px #FFF, 1890px 456px #FFF, 345px 1234px #FFF, 567px 1890px #FFF, 987px 567px #FFF, 1345px 234px #FFF, 678px 1456px #FFF, 1789px 987px #FFF, 123px 1345px #FFF, 1567px 678px #FFF, 456px 1789px #FFF, 1234px 345px #FFF, 789px 1567px #FFF, 1456px 123px #FFF, 234px 456px #FFF, 1678px 1234px #FFF, 876px 1890px #FFF, 1890px 234px #FFF, 345px 789px #FFF, 987px 1456px #FFF, 567px 345px #FFF, 1345px 1678px #FFF, 678px 987px #FFF, 1789px 567px #FFF, 123px 234px #FFF, 1567px 1890px #FFF, 456px 345px #FFF, 1234px 678px #FFF, 789px 1234px #FFF, 1456px 876px #FFF, 234px 1567px #FFF, 1678px 123px #FFF, 876px 456px #FFF, 1890px 1789px #FFF, 345px 987px #FFF, 987px 234px #FFF, 567px 1678px #FFF, 1345px 456px #FFF, 678px 1345px #FFF, 1789px 789px #FFF, 123px 567px #FFF, 1567px 1234px #FFF;
+  animation: animStar 50s linear infinite;
+}
+
+#stars:after {
+  content: " ";
+  position: absolute;
+  top: 2000px;
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  box-shadow: 1794px 970px #FFF, 320px 1305px #FFF, 755px 1145px #FFF, 1682px 1167px #FFF, 943px 1681px #FFF, 1530px 1009px #FFF, 219px 1412px #FFF, 1039px 454px #FFF, 1686px 1320px #FFF, 341px 1580px #FFF, 1524px 265px #FFF, 1149px 1629px #FFF, 1673px 1502px #FFF, 821px 1793px #FFF, 1706px 1432px #FFF, 1623px 824px #FFF, 1753px 1967px #FFF, 1024px 341px #FFF, 1389px 743px #FFF, 794px 1899px #FFF, 456px 987px #FFF, 1234px 456px #FFF, 876px 1567px #FFF, 234px 789px #FFF, 1456px 234px #FFF, 987px 1345px #FFF, 567px 1789px #FFF, 1678px 567px #FFF, 345px 1234px #FFF, 1890px 876px #FFF, 678px 1456px #FFF, 1345px 987px #FFF, 789px 345px #FFF, 1567px 1678px #FFF, 123px 1890px #FFF, 1789px 123px #FFF, 456px 678px #FFF, 1234px 1567px #FFF, 876px 234px #FFF, 1456px 789px #FFF, 234px 1345px #FFF, 1678px 456px #FFF, 567px 987px #FFF, 1890px 1234px #FFF, 345px 567px #FFF, 987px 1678px #FFF, 678px 234px #FFF, 1345px 1456px #FFF, 123px 876px #FFF, 1567px 345px #FFF, 789px 1789px #FFF, 1234px 123px #FFF, 456px 1567px #FFF, 1678px 789px #FFF, 234px 987px #FFF, 1456px 1345px #FFF, 876px 678px #FFF, 1890px 456px #FFF, 345px 1234px #FFF, 567px 1890px #FFF, 987px 567px #FFF, 1345px 234px #FFF, 678px 1456px #FFF, 1789px 987px #FFF, 123px 1345px #FFF, 1567px 678px #FFF, 456px 1789px #FFF, 1234px 345px #FFF, 789px 1567px #FFF, 1456px 123px #FFF, 234px 456px #FFF, 1678px 1234px #FFF, 876px 1890px #FFF, 1890px 234px #FFF, 345px 789px #FFF, 987px 1456px #FFF, 567px 345px #FFF, 1345px 1678px #FFF, 678px 987px #FFF, 1789px 567px #FFF, 123px 234px #FFF, 1567px 1890px #FFF, 456px 345px #FFF, 1234px 678px #FFF, 789px 1234px #FFF, 1456px 876px #FFF, 234px 1567px #FFF, 1678px 123px #FFF, 876px 456px #FFF, 1890px 1789px #FFF, 345px 987px #FFF, 987px 234px #FFF, 567px 1678px #FFF, 1345px 456px #FFF, 678px 1345px #FFF, 1789px 789px #FFF, 123px 567px #FFF, 1567px 1234px #FFF;
+}
+
+#stars2 {
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  box-shadow: 1112px 1523px #FFF, 743px 892px #FFF, 1501px 234px #FFF, 289px 1789px #FFF, 1834px 1456px #FFF, 1923px 678px #FFF, 456px 1234px #FFF, 1678px 1890px #FFF, 234px 567px #FFF, 1890px 1123px #FFF, 345px 1456px #FFF, 987px 789px #FFF, 1456px 345px #FFF, 567px 1678px #FFF, 1789px 987px #FFF, 123px 1234px #FFF, 1234px 876px #FFF, 876px 1567px #FFF, 1567px 123px #FFF, 678px 1345px #FFF, 1345px 567px #FFF, 234px 987px #FFF, 1890px 345px #FFF, 456px 1789px #FFF, 789px 456px #FFF, 1678px 234px #FFF, 345px 1890px #FFF, 987px 1456px #FFF, 1234px 678px #FFF, 567px 987px #FFF, 1456px 1234px #FFF, 123px 789px #FFF, 1789px 456px #FFF, 876px 1345px #FFF, 1567px 234px #FFF, 234px 1678px #FFF, 1345px 876px #FFF, 678px 567px #FFF, 1890px 1567px #FFF, 456px 123px #FFF;
+  animation: animStar 100s linear infinite;
+}
+
+#stars2:after {
+  content: " ";
+  position: absolute;
+  top: 2000px;
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  box-shadow: 1112px 1523px #FFF, 743px 892px #FFF, 1501px 234px #FFF, 289px 1789px #FFF, 1834px 1456px #FFF, 1923px 678px #FFF, 456px 1234px #FFF, 1678px 1890px #FFF, 234px 567px #FFF, 1890px 1123px #FFF, 345px 1456px #FFF, 987px 789px #FFF, 1456px 345px #FFF, 567px 1678px #FFF, 1789px 987px #FFF, 123px 1234px #FFF, 1234px 876px #FFF, 876px 1567px #FFF, 1567px 123px #FFF, 678px 1345px #FFF, 1345px 567px #FFF, 234px 987px #FFF, 1890px 345px #FFF, 456px 1789px #FFF, 789px 456px #FFF, 1678px 234px #FFF, 345px 1890px #FFF, 987px 1456px #FFF, 1234px 678px #FFF, 567px 987px #FFF, 1456px 1234px #FFF, 123px 789px #FFF, 1789px 456px #FFF, 876px 1345px #FFF, 1567px 234px #FFF, 234px 1678px #FFF, 1345px 876px #FFF, 678px 567px #FFF, 1890px 1567px #FFF, 456px 123px #FFF;
+}
+
+#stars3 {
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  box-shadow: 891px 1456px #FFF, 1523px 678px #FFF, 234px 1890px #FFF, 1789px 345px #FFF, 567px 1234px #FFF, 1234px 789px #FFF, 456px 1567px #FFF, 1678px 987px #FFF, 987px 234px #FFF, 345px 1678px #FFF, 1456px 456px #FFF, 789px 1345px #FFF, 1890px 567px #FFF, 123px 1789px #FFF, 1567px 876px #FFF, 678px 345px #FFF, 1345px 1234px #FFF, 234px 987px #FFF, 876px 1890px #FFF, 1789px 123px #FFF;
+  animation: animStar 150s linear infinite;
+}
+
+#stars3:after {
+  content: " ";
+  position: absolute;
+  top: 2000px;
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  box-shadow: 891px 1456px #FFF, 1523px 678px #FFF, 234px 1890px #FFF, 1789px 345px #FFF, 567px 1234px #FFF, 1234px 789px #FFF, 456px 1567px #FFF, 1678px 987px #FFF, 987px 234px #FFF, 345px 1678px #FFF, 1456px 456px #FFF, 789px 1345px #FFF, 1890px 567px #FFF, 123px 1789px #FFF, 1567px 876px #FFF, 678px 345px #FFF, 1345px 1234px #FFF, 234px 987px #FFF, 876px 1890px #FFF, 1789px 123px #FFF;
+}
+
+#title {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  font-size: 50px;
+  letter-spacing: 10px;
+  margin-top: -60px;
+  padding-left: 10px;
+}
+
+#title span {
+  background: -webkit-linear-gradient(white, #38495a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-container {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.playworld-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+  padding: 48px 72px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 720px;
+  box-sizing: border-box;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  padding: 24px 32px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  width: 720px;
+  margin-top: 16px;
+  box-sizing: border-box;
+}
+
+.info-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1B2735;
+  margin: 0 0 12px 0;
+}
+
+.info-content {
+  color: #2e3b53;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.card-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: #1B2735;
+  margin: 0 0 24px 0;
+  letter-spacing: 2px;
+}
+
+.logo-container {
+  margin: 24px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.playworld-logo {
+  max-width: 240px;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+.start-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 19px 58px;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 2px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  margin-top: 24px;
+}
+
+@keyframes animStar {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-2000px);
+  }
+}

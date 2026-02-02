@@ -1,0 +1,29 @@
+h1 { color: #e67e22; }
+body {
+	background: linear-gradient(135deg, #fffbe6 0%, #ffe7c7 100%);
+	color: #222;
+	font-family: 'Poppins', 'Segoe UI', 'Roboto', Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+h1 {
+	color: #e67e22;
+	margin-top: 48px;
+	font-size: 2.5rem;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+p {
+	font-size: 1.2rem;
+	margin-top: 24px;
+	color: #444;
+}
+.container {
+	max-width: 600px;
+	margin: 0 auto;
+	background: rgba(255,255,255,0.85);
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+	padding: 40px 32px;
+	margin-top: 32px;
+}

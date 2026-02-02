@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(135deg, #f3e0fc 0%, #e0eafc 100%);
+  color: #222;
+  font-family: 'Poppins', 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 16px 0;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  border-radius: 0 0 16px 16px;
+}
+
+nav a {
+  color: #8e44ad;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #5e3370;
+  text-decoration: underline;
+}
+
+h1 {
+  color: #8e44ad;
+  margin-top: 48px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-top: 24px;
+  color: #444;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(255,255,255,0.85);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 40px 32px;
+  margin-top: 32px;
+}
+
+/* Add your custom styles here */

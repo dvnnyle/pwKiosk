@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Billetter</title>
+  <link rel="stylesheet" href="../styles/printTicket.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="stars2"></div>
+  <div id="stars3"></div>
+
+  <div class="container">
+    <h1>Billetter</h1>
+    <hr class="title-divider">
+
+    <p id="summaryTopText" style="margin:6px 0 12px;color:#445;font-size:1.05rem;"></p>
+
+    <div style="margin-bottom:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+      <button id="selectAllBtn" class="btn select-btn">Velg alle</button>
+      <button id="deselectAllBtn" class="btn deselect-btn">Fjern alle</button>
+    </div>
+
+    <p id="summaryCountText" style="margin:6px 0 12px;color:#445;font-size:1.05rem;"></p>
+
+    <div id="printStatus" style="margin-top:8px;color:#8e44ad;font-weight:500;"></div>
+
+    <div id="ticketsContainer" style="margin-top:16px;">
+      <div id="ticketsList" style="max-height:420px;overflow-y:auto;"></div>
+      <button id="printSelectedBtn" style="background:#8e44ad;color:#fff;font-family:'Poppins';font-size:1.2rem;padding:12px 24px;border:none;border-radius:8px;cursor:pointer;margin-top:16px;display:none;width:100%;">Print valgte billetter</button>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-actions">
+      <button id="backBtn" class="btn back-btn" aria-label="Tilbake">Tilbake</button>
+      <button id="exitBtn" class="btn exit-btn" aria-label="Avslutt">Avslutt</button>
+    </div>
+  </div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/availableTickets.js"></script>
+  <style>
+    /* Bottom action bar */
+    .footer-actions {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .back-btn {
+      background: #ffffff;
+      color: #6a5f9e;
+      border-color: #6a5f9e;
+    }
+    .back-btn:hover { background: #f2efff; }
+    .back-btn:focus { outline: 2px solid #d0c8eb; outline-offset: 2px; }
+
+    .exit-btn {
+      background: #e74c3c;
+      color: #ffffff;
+    }
+    .exit-btn:hover { background: #c0392b; }
+    .exit-btn:focus { outline: 2px solid #f8c9c3; outline-offset: 2px; }
+
+    /* Divider above footer actions */
+    .footer-divider {
+      margin: 24px 0;
+      border: 0;
+      border-top: 1px solid #d0c8eb;
+    }
+
+    /* Select/Deselect buttons styling */
+    .select-btn {
+      background: #27ae60;
+      color: #ffffff;
+    }
+    .select-btn:hover { background: #1f8f50; }
+    .select-btn:focus { outline: 2px solid #bfe6cf; outline-offset: 2px; }
+
+    .deselect-btn {
+      background: #e74c3c;
+      color: #ffffff;
+    }
+    .deselect-btn:hover { background: #c0392b; }
+    .deselect-btn:focus { outline: 2px solid #f8c9c3; outline-offset: 2px; }
+  </style>
+</body>
+</html>

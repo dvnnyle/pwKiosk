@@ -1,0 +1,29 @@
+A JavaScript error occurred in the main process
+
+Uncaught Exception:
+
+Error: Cannot find module 'firebase-admin'
+
+Require stack:
+
+- C:\Users\Neuye\AppData\Local\Programs\electron-app\resources\app.asar\main.js
+
+at Module._resolveFilename (node:internal/modules/cjs/loader: 1055:15)
+
+at s._resolveFilename (node:electron/js2c/browser_init:2:115690)
+
+at Module._load (node:internal/modules/cjs/loader:908:27)
+
+at c._load (node:electron/js2c/node_init:2:13672)
+
+at Module.require (node:internal/modules/cjs/loader:1122:19) at require (node:internal/modules/helpers:130:18)
+
+at Object.<anonymous>
+
+(C:\Users\Neuye\AppData\Local\Programs\electron-app\resources\app.asar\main.js:6:15)
+
+at Module._compile (node:internal/modules/cjs/loader: 1256:14)
+
+at Module._extensions..js (node:internal/modules/cjs/loader:1311:10)
+
+at Module.load (node:internal/modules/cjs/loader:1098:32)

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Print</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --bg2: #0d1426;
+      --card: #16233a; /* slightly lighter for contrast */
+      --text: #e5e7eb;
+      --muted: #a1a9b8;
+      --border: #2a3a50; /* a bit brighter for clearer edges */
+      --accent: #7c5cff;
+      --accent2: #60a5fa;
+      --hover: #0f1a2f;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; font-family:'Poppins', sans-serif; background: var(--bg); color: var(--text); }
+    .container { max-width: 980px; margin: 32px auto; padding: 0 16px; }
+    .header { display:flex; align-items:center; justify-content:space-between; margin-bottom: 16px; }
+    .title { font-size: 26px; font-weight: 700; margin:0; letter-spacing: 0.2px; }
+    .section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; box-shadow: 0 10px 24px rgba(5,10,20,0.3); }
+    .section-title { font-size: 15px; font-weight: 600; margin:0 0 8px; color: var(--text); opacity: 0.92; }
+    .row { display:flex; flex-wrap: wrap; gap: 8px; align-items:center; }
+    .label { display:block; color: var(--muted); font-size:13px; margin-bottom:6px; }
+    .input { width:100%; height:40px; padding:0 12px; border-radius:10px; border:1px solid var(--border); background: #0e1626; color: var(--text); font-family:'Poppins', sans-serif; }
+    .input::placeholder { color: #7b8797; }
+    .form-row { display:flex; gap:12px; align-items:flex-start; margin-bottom:12px; }
+    .form-col { flex: 1; }
+    .btn { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; font-size: 14px; font-weight: 600; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease; }
+    .btn:hover { background: var(--hover); border-color: #243244; transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #0b1220; border-color: transparent; }
+    .btn-primary:hover { filter: brightness(1.05); }
+    .status { margin-top:8px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="title">Custom Print</h1>
+      <div class="row">
+        <button id="backAdminBtn" class="btn">Til Admin Home</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Billetinfo</h2>
+      <div class="form-row" style="margin-top:8px;">
+        <div class="form-col">
+          <label class="label" for="customerNameInput">Navn</label>
+          <input id="customerNameInput" class="input" type="text" placeholder="Kundenavn" />
+        </div>
+        <div class="form-col">
+          <label class="label" for="phoneInput">Telefon (valgfritt)</label>
+          <input id="phoneInput" class="input" type="text" placeholder="8 siffer" maxlength="8" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-col">
+          <label class="label" for="ticketNameInput">Billetnavn</label>
+          <input id="ticketNameInput" class="input" type="text" placeholder="F.eks. Lek hele dagen eller 60 min" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-col">
+          <label class="label" for="durationHours">Timer</label>
+          <select id="durationHours" class="input">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+          </select>
+        </div>
+        <div class="form-col">
+          <label class="label" for="durationMinutes">Minutter</label>
+          <select id="durationMinutes" class="input">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+            <option value="32">32</option>
+            <option value="33">33</option>
+            <option value="34">34</option>
+            <option value="35">35</option>
+            <option value="36">36</option>
+            <option value="37">37</option>
+            <option value="38">38</option>
+            <option value="39">39</option>
+            <option value="40">40</option>
+            <option value="41">41</option>
+            <option value="42">42</option>
+            <option value="43">43</option>
+            <option value="44">44</option>
+            <option value="45">45</option>
+            <option value="46">46</option>
+            <option value="47">47</option>
+            <option value="48">48</option>
+            <option value="49">49</option>
+            <option value="50">50</option>
+            <option value="51">51</option>
+            <option value="52">52</option>
+            <option value="53">53</option>
+            <option value="54">54</option>
+            <option value="55">55</option>
+            <option value="56">56</option>
+            <option value="57">57</option>
+            <option value="58">58</option>
+            <option value="59">59</option>
+            <option value="60">60</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-col">
+          <label class="label" for="copiesCount">Antall</label>
+          <select id="copiesCount" class="input">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+        </div>
+      </div>
+      <div id="customPrintStatus" class="status"></div>
+    </div>
+
+    <div class="row" style="justify-content:flex-end;margin-top:16px;">
+      <button id="printCustomBtn" class="btn btn-primary">Print Custom Ticket</button>
+    </div>
+  </div>
+
+  <script src="../../js/customPrint.js"></script>
+</body>
+</html>
